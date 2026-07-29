@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>careerwithVenkataSatish — Data Analyst Roadmap | Built from 100+ Real JDs</title>
+  <style>
+    :root {
+      --bg: #08090a;
+      --bg2: #111213;
+      --bg3: #17181a;
+      --line: #26221d;
+      --orange: #ff7a1a;
+      --orange-dim: #c25e14;
+      --orange-glow: rgba(255, 122, 26, .15);
+      --text: #f2ede6;
+      --text-dim: #a8a29a;
+      --text-faint: #6b655e;
+      --green: #5ec98d;
+      --blue: #5aa9e6;
+      --yellow: #e8c14a;
+      --red: #e0654f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      line-height: 1.55;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: Georgia, 'Times New Roman', serif;
+      letter-spacing: .2px;
+      margin: 0 0 .4em;
+    }
+
+    a {
+      color: var(--orange);
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* ---------- BRANDING & HERO ---------- */
+    .corner-brand {
+      position: fixed;
+      top: 14px;
+      right: 20px;
+      z-index: 1000;
+      background: rgba(17, 18, 19, .92);
+      border: 1px solid var(--orange);
+      color: #fff;
+      padding: 6px 16px;
+      border-radius: 30px;
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .5px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 20px rgba(255, 122, 26, .3);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+
+    .corner-brand .brand-pulse {
+      width: 8px;
+      height: 8px;
+      background: var(--orange);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--orange);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: .5;
+        transform: scale(1.2);
+      }
+    }
+
+    .top-brand-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      background: rgba(255, 122, 26, .12);
+      border: 1px solid rgba(255, 122, 26, .4);
+      padding: 7px 18px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(255, 122, 26, .15);
+    }
+
+    .top-brand-text {
+      font-size: 1.1rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      background: linear-gradient(135deg, #ffffff 30%, var(--orange) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    header.hero {
+      padding: 60px 0 40px;
+      border-bottom: 1px solid var(--line);
+      background:
+        radial-gradient(ellipse 900px 400px at 15% -10%, var(--orange-glow), transparent 60%),
+        var(--bg);
+      position: relative;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: .72rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--orange);
+      border: 1px solid var(--orange-dim);
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-bottom: 18px;
+    }
+
+    h1.title {
+      font-size: clamp(2rem, 4.5vw, 3.3rem);
+      color: #fff;
+      max-width: 900px;
+    }
+
+    h1.title span {
+      color: var(--orange);
+    }
+
+    .hero-sub {
+      color: var(--text-dim);
+      max-width: 720px;
+      font-size: 1.05rem;
+      margin-bottom: 26px;
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .stat-chip {
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px 18px;
+      min-width: 140px;
+    }
+
+    .stat-chip b {
+      display: block;
+      font-size: 1.5rem;
+      color: var(--orange);
+      font-family: Georgia, serif;
+    }
+
+    .stat-chip span {
+      font-size: .78rem;
+      color: var(--text-faint);
+    }
+
+    /* ---------- NAV ---------- */
+    nav.tabs {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(8, 9, 10, .96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabbar {
+      display: flex;
+      overflow-x: auto;
+      gap: 2px;
+      padding: 0 22px;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .tabbar::-webkit-scrollbar {
+      height: 4px;
+    }
+
+    .tab-btn {
+      background: none;
+      border: none;
+      color: var(--text-dim);
+      padding: 15px 16px;
+      font-size: .86rem;
+      cursor: pointer;
+      white-space: nowrap;
+      border-bottom: 2px solid transparent;
+      font-weight: 600;
+      transition: .15s;
+    }
+
+    .tab-btn:hover {
+      color: #fff;
+    }
+
+    .tab-btn.active {
+      color: var(--orange);
+      border-bottom-color: var(--orange);
+    }
+
+    /* ---------- SEARCH ---------- */
+    .search-wrap {
+      padding: 22px 0 0;
+    }
+
+    #globalSearch {
+      width: 100%;
+      padding: 13px 16px;
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      color: var(--text);
+      font-size: .95rem;
+      outline: none;
+    }
+
+    #globalSearch:focus {
+      border-color: var(--orange-dim);
+    }
+
+    .search-hint {
+      font-size: .75rem;
+      color: var(--text-faint);
+      margin-top: 6px;
+    }
+
+    /* ---------- SECTIONS ---------- */
+    main {
+      padding: 34px 0 90px;
+    }
+
+    .panel {
+      display: none;
+    }
+
+    .panel.active {
+      display: block;
+      animation: fade .25s ease;
+    }
+
+    @keyframes fade {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    .section-title {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin: 44px 0 18px;
+    }
+
+    .section-title h2 {
+      font-size: 1.5rem;
+      color: #fff;
+    }
+
+    .section-title .count-badge {
+      font-size: .75rem;
+      color: var(--text-faint);
+      font-family: system-ui;
+    }
+
+    .section-title:first-child {
+      margin-top: 0;
+    }
+
+    /* ---------- OVERVIEW: JD BAR CHART ---------- */
+    .jd-note {
+      color: var(--text-dim);
+      font-size: .92rem;
+      margin-bottom: 20px;
+      max-width: 820px;
+    }
+
+    .bar-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 11px;
+    }
+
+    .bar-label {
+      width: 180px;
+      flex-shrink: 0;
+      font-size: .86rem;
+      color: var(--text-dim);
+    }
+
+    .bar-track {
+      flex: 1;
+      background: var(--bg3);
+      border-radius: 6px;
+      height: 20px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--orange-dim), var(--orange));
+      border-radius: 6px 0 0 6px;
+    }
+
+    .bar-pct {
+      width: 80px;
+      text-align: right;
+      font-size: .82rem;
+      color: var(--orange);
+      font-weight: 600;
+    }
+
+    .company-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 16px;
+    }
+
+    .company-tags span {
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: .76rem;
+      color: var(--text-faint);
+    }
+
+    /* ---------- ROADMAP ---------- */
+    .month-card {
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+
+    .month-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .month-head h3 {
+      color: var(--orange);
+      font-size: 1.15rem;
+      margin: 0;
+    }
+
+    .month-head .month-goal {
+      font-size: .82rem;
+      color: var(--text-faint);
+    }
+
+    .week-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .week-box {
+      background: var(--bg3);
+      border-radius: 10px;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+    }
+
+    .week-box h4 {
+      font-size: .85rem;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .week-box ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: .83rem;
+      color: var(--text-dim);
+    }
+
+    .week-box li {
+      margin-bottom: 4px;
+    }
+
+    /* ---------- MODULE CARD LAYOUT ---------- */
+    .module-hero {
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 24px 26px;
+      margin-bottom: 24px;
+      border-left: 4px solid var(--mcolor, var(--orange));
+    }
+
+    .module-hero .why {
+      color: var(--text-dim);
+      font-size: .94rem;
+    }
+
+    .module-hero .demand-tag {
+      display: inline-block;
+      background: var(--orange-glow);
+      color: var(--orange);
+      font-size: .78rem;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .topics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .topic-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: .85rem;
+      color: var(--text-dim);
+    }
+
+    .topic-item input {
+      margin-top: 3px;
+      accent-color: var(--orange);
+      cursor: pointer;
+    }
+
+    .progress-wrap {
+      margin-top: 18px;
+    }
+
+    .progress-bar-bg {
+      background: var(--bg3);
+      height: 8px;
+      border-radius: 5px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: var(--orange);
+      width: 0%;
+      transition: width .3s;
+    }
+
+    .progress-label {
+      font-size: .75rem;
+      color: var(--text-faint);
+      margin-top: 5px;
+    }
+
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+
+    .resource-card {
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px 16px;
+      transition: .15s;
+    }
+
+    .resource-card:hover {
+      border-color: var(--orange-dim);
+    }
+
+    .resource-card a {
+      font-weight: 600;
+      text-decoration: none;
+      font-size: .92rem;
+    }
+
+    .resource-card p {
+      margin: 6px 0 0;
+      font-size: .8rem;
+      color: var(--text-faint);
+    }
+
+    .res-type {
+      font-size: .68rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-faint);
+    }
+
+    /* ---------- MCQ / SCENARIO ---------- */
+    .qa-item {
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+
+    .qa-item summary {
+      padding: 14px 16px;
+      cursor: pointer;
+      font-size: .9rem;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      gap: 10px;
+    }
+
+    .qa-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .qa-item summary::before {
+      content: "+";
+      color: var(--orange);
+      font-weight: 700;
+      width: 16px;
+      flex-shrink: 0;
+    }
+
+    .qa-item[open] summary::before {
+      content: "–";
+    }
+
+    .qa-item summary .qtag {
+      font-size: .68rem;
+      color: var(--text-faint);
+      background: var(--bg3);
+      padding: 2px 7px;
+      border-radius: 5px;
+      margin-left: auto;
+      flex-shrink: 0;
+    }
+
+    .qa-body {
+      padding: 0 16px 16px 42px;
+      font-size: .86rem;
+      color: var(--text-dim);
+      border-top: 1px solid var(--line);
+      margin-top: 2px;
+      padding-top: 12px;
+    }
+
+    .mcq-options {
+      list-style: none;
+      margin: 8px 0;
+      padding: 0;
+    }
+
+    .mcq-options li {
+      padding: 6px 10px;
+      border-radius: 6px;
+      margin-bottom: 4px;
+      background: var(--bg3);
+      font-size: .85rem;
+    }
+
+    .mcq-options li.correct {
+      background: rgba(94, 201, 141, .14);
+      color: var(--green);
+      border: 1px solid rgba(94, 201, 141, .35);
+    }
+
+    .explain {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--line);
+      font-size: .83rem;
+    }
+
+    .explain b {
+      color: var(--orange);
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      color: var(--text-dim);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: .78rem;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--orange);
+      color: #1a0e00;
+      border-color: var(--orange);
+      font-weight: 700;
+    }
+
+    /* ---------- PROJECTS ---------- */
+    .project-card {
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    .project-card h3 {
+      color: #fff;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .project-card .stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 10px 0;
+    }
+
+    .stack span {
+      background: var(--bg3);
+      border: 1px solid var(--line);
+      font-size: .72rem;
+      padding: 3px 9px;
+      border-radius: 5px;
+      color: var(--orange);
+    }
+
+    .project-card .resume-line {
+      background: var(--bg3);
+      border-left: 3px solid var(--orange);
+      padding: 10px 14px;
+      font-size: .83rem;
+      margin-top: 10px;
+      color: var(--text-dim);
+      font-style: italic;
+    }
+
+    /* ---------- TOOLKIT ---------- */
+    .tool-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .tool-card {
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    .tool-card h4 {
+      color: #fff;
+      font-size: .95rem;
+      margin-bottom: 4px;
+    }
+
+    .tool-card .tool-tag {
+      font-size: .7rem;
+      color: var(--orange);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .tool-card p {
+      font-size: .82rem;
+      color: var(--text-faint);
+      margin: 8px 0 0;
+    }
+
+    /* ---------- OVERALL PROGRESS FOOTER ---------- */
+    .sticky-progress {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(10, 10, 10, .95);
+      border-top: 1px solid var(--line);
+      padding: 10px 22px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      z-index: 60;
+      backdrop-filter: blur(6px);
+    }
+
+    .sticky-progress .label {
+      font-size: .78rem;
+      color: var(--text-faint);
+      white-space: nowrap;
+    }
+
+    .sticky-progress .bar {
+      flex: 1;
+      max-width: 400px;
+      height: 8px;
+      background: var(--bg3);
+      border-radius: 5px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+
+    .sticky-progress .bar-fill {
+      height: 100%;
+      background: var(--orange);
+      width: 0%;
+      transition: width .3s;
+    }
+
+    .sticky-progress .pct {
+      font-size: .85rem;
+      color: var(--orange);
+      font-weight: 700;
+      width: 44px;
+    }
+
+    .reset-btn {
+      background: none;
+      border: 1px solid var(--line);
+      color: var(--text-faint);
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: .75rem;
+      cursor: pointer;
+    }
+
+    .reset-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    footer {
+      padding: 30px 0 100px;
+      color: var(--text-faint);
+      font-size: .8rem;
+      border-top: 1px solid var(--line);
+      margin-top: 40px;
+    }
+
+    @media(max-width:640px) {
+      .bar-label {
+        width: 120px;
+        font-size: .78rem;
+      }
+
+      .qa-body {
+        padding-left: 16px;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      width: 9px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--line);
+      border-radius: 5px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="corner-brand">
+    <span class="brand-pulse"></span>
+    <span>careerwithVenkataSatish</span>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="top-brand-bar">
+        <span class="top-brand-text">careerwithVenkataSatish</span>
+      </div>
+      <br>
+      <span class="eyebrow">Built from 100+ real job descriptions · Cognizant → JPMorgan → Citi → Accenture</span>
+      <h1 class="title">Data Analyst Roadmap: <span>Zero to Placed</span> in 90 Days</h1>
+      <p class="hero-sub">This isn't a generic "learn SQL and Python" list. Every module, every MCQ, every project below
+        was reverse-engineered from 100+ live data analyst job postings on Naukri, LinkedIn and Monster — from Cognizant
+        and HCL to JPMorgan, Citi and EY. If a skill shows up in the JDs, it's here. If it doesn't, it isn't.</p>
+      <div class="hero-stats" id="heroStats"></div>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <div class="tabbar" id="tabbar"></div>
+  </nav>
+
+  <main class="container">
+    <div class="search-wrap">
+      <input id="globalSearch" type="text" placeholder="Search anything — a topic, a tool, a question, a project...">
+      <div class="search-hint">Searches across MCQs, scenarios, resources and projects. Jumps you to the right tab.
+      </div>
+    </div>
+
+    <div id="panels"></div>
+  </main>
+
+  <div class="sticky-progress">
+    <span class="label">Your progress</span>
+    <div class="bar">
+      <div class="bar-fill" id="overallBarFill"></div>
+    </div>
+    <span class="pct" id="overallPct">0%</span>
+    <button class="reset-btn" id="resetBtn">Reset progress</button>
+  </div>
+
+  <footer>
+    <div class="container">
+      Curriculum compiled and structured by careerwithVenkataSatish, mapped directly to current market demand. Save this
+      page (Ctrl+S) — everything here works fully offline once downloaded, and your checkbox progress is saved in this
+      browser.
+    </div>
+  </footer>
+
+  <script>
+    /* =========================================================
+       1. JD ANALYSIS DATA — tallied from the 100+ uploaded JDs
+       ========================================================= */
+    const jdSkills = [
+      { name: "SQL", pct: 90 },
+      { name: "Python", pct: 62 },
+      { name: "Power BI", pct: 56 },
+      { name: "Excel / Advanced Excel", pct: 50 },
+      { name: "Tableau", pct: 38 },
+      { name: "Data Cleaning & Validation", pct: 44 },
+      { name: "Dashboards & Reporting", pct: 70 },
+      { name: "Stakeholder Communication", pct: 60 },
+      { name: "Statistics", pct: 26 },
+      { name: "Data Modeling / DAX", pct: 22 },
+      { name: "ETL Concepts", pct: 18 },
+      { name: "R", pct: 16 },
+      { name: "VBA / Automation", pct: 16 },
+      { name: "Machine Learning basics", pct: 14 },
+      { name: "Cloud (Azure/AWS/GCP)", pct: 14 },
+      { name: "Big Data (Hadoop/Spark)", pct: 10 },
+    ];
+    const companyList = ["Cognizant", "TCS", "Accenture", "Wipro", "HCL", "Capgemini", "EY", "Citi", "JPMorgan Chase", "Siemens", "Caterpillar", "CGI", "EXL", "Optum", "Hitachi Energy", "Goibibo", "MakeMyTrip", "Snapdeal", "Coupang", "Paisabazaar", "Indegene", "Birlasoft", "Virtusa", "Sutherland", "IQVIA", "eClerx", "LKQ", "Cohere Health", "Aditya Birla Capital", "+ 20 more"];
+
+    /* =========================================================
+       2. ROADMAP DATA — the 3-month plan
+       ========================================================= */
+    const roadmap = [
+      {
+        month: "Month 1 — Foundations", goal: "Get fluent in the tools every single JD assumes you already know",
+        weeks: [
+          { title: "Week 1 — Excel", items: ["Formulas: VLOOKUP, XLOOKUP, INDEX/MATCH", "Pivot Tables & Pivot Charts", "Data cleaning: Text-to-Columns, Remove Duplicates, IFERROR", "Conditional formatting + basic charting"] },
+          { title: "Week 2 — SQL Basics", items: ["SELECT, WHERE, ORDER BY, GROUP BY, HAVING", "JOINS: INNER/LEFT/RIGHT/FULL, self joins", "Aggregate functions, subqueries", "Practice 20+ problems on SQLZoo/Mode"] },
+          { title: "Week 3 — SQL Intermediate + Stats", items: ["Window functions: RANK, ROW_NUMBER, LAG/LEAD", "CTEs and nested CTEs", "Descriptive stats: mean/median/mode/std dev", "Probability basics, normal distribution"] },
+          { title: "Week 4 — Data Thinking", items: ["Data types & data quality dimensions", "Intro to KPIs and business metrics (revenue, churn, CAC, retention)", "Excel + SQL combined mini-exercise", "Take Module 1 & 2 MCQ tests below"] },
+        ]
+      },
+      {
+        month: "Month 2 — Visualization & Programming", goal: "Turn raw data into dashboards and start automating with Python",
+        weeks: [
+          { title: "Week 5 — Power BI Core", items: ["Power Query: shape & transform data", "Data modeling: star schema, relationships", "Basic DAX: SUM, CALCULATE, FILTER", "Build your first 2 dashboards"] },
+          { title: "Week 6 — Power BI / Tableau Advanced", items: ["Advanced DAX: time intelligence, variables", "Tableau: calculated fields, LOD expressions", "Dashboard design principles & storytelling", "Publish to Power BI Service / Tableau Public"] },
+          { title: "Week 7 — Python for Analysts", items: ["Python basics, Jupyter/Colab setup", "Pandas: read_csv, filtering, groupby, merge", "NumPy basics, handling missing data", "Matplotlib/Seaborn for quick EDA plots"] },
+          { title: "Week 8 — First Project", items: ["Pick Project 1 from the Projects tab", "Clean data with Python, model in Power BI", "Push code to GitHub with a proper README", "Write the resume bullet for it"] },
+        ]
+      },
+      {
+        month: "Month 3 — Depth, Projects & Placement", goal: "Get the edge over other candidates and start applying",
+        weeks: [
+          { title: "Week 9 — Advanced SQL + Optimization", items: ["Query optimization & indexing basics", "Complex multi-table joins on messy schemas", "Stored procedures overview", "Mock SQL interview rounds (timed)"] },
+          { title: "Week 10 — Projects 2 & 3", items: ["Build the ETL + dashboard project", "Build the segmentation/A-B testing project", "Document business impact, not just steps", "Record a 2-min Loom walkthrough of one project"] },
+          { title: "Week 11 — Interview Prep", items: ["Drill MCQs + scenario questions across all modules", "Practice 'walk me through a dashboard you built'", "STAR method for behavioral questions", "Mock interview with a peer or on Pramp"] },
+          { title: "Week 12 — Apply + Polish", items: ["Rewrite resume around the JD keywords in Overview tab", "Apply to 5-10 roles/day, tailor 1 bullet per JD", "Optimize LinkedIn: headline, skills, featured projects", "Follow up, iterate on rejections, keep applying"] },
+        ]
+      },
+    ];
+
+    /* =========================================================
+       3. MODULES — topics, resources, MCQs, scenarios
+       ========================================================= */
+    const modules = {
+      sql: {
+        label: "SQL", color: "#5aa9e6", demand: "Asked in 90% of JDs — the single most important skill",
+        why: "From Cognizant to JPMorgan to Citi, SQL appears in nearly every JD you gave me — sometimes as the only mandatory skill. JDs specifically call out joins, window functions, CTEs and query optimization (see Indegene, EXL, Sutherland).",
+        topics: ["SELECT / WHERE / ORDER BY", "GROUP BY & HAVING", "All JOIN types + self joins", "Subqueries & CTEs", "Window functions (RANK, LAG/LEAD, running totals)", "Aggregate + CASE WHEN logic", "Query optimization & indexing basics", "Stored procedures (overview)"],
+        resources: [
+          { t: "SQLZoo", u: "https://sqlzoo.net/", d: "Interactive, beginner-friendly SQL exercises with instant feedback.", type: "Practice" },
+          { t: "Mode SQL Tutorial", u: "https://mode.com/sql-tutorial/", d: "One of the best free structured SQL courses, basic to advanced.", type: "Course" },
+          { t: "SQLBolt", u: "https://sqlbolt.com/", d: "Short interactive lessons, great for absolute beginners.", type: "Course" },
+          { t: "LeetCode Database", u: "https://leetcode.com/problemset/database/", d: "Interview-style SQL problems, filter by difficulty.", type: "Practice" },
+          { t: "HackerRank SQL", u: "https://www.hackerrank.com/domains/sql", d: "Structured SQL skill tracks with certificates.", type: "Practice" },
+          { t: "DataLemur", u: "https://datalemur.com/", d: "Real SQL/analytics interview questions from FAANG & product companies.", type: "Interview Prep" },
+          { t: "StrataScratch", u: "https://www.stratascratch.com/", d: "Real data science/analyst interview questions with company tags.", type: "Interview Prep" },
+          { t: "DB Fiddle", u: "https://www.db-fiddle.com/", d: "Free online SQL sandbox — no install needed to practice.", type: "Tool" },
+        ],
+        mcqs: [
+          { q: "Which clause filters groups after GROUP BY has been applied?", opts: ["WHERE", "HAVING", "FILTER", "ORDER BY"], a: 1, ex: "WHERE filters rows before grouping; HAVING filters the grouped results." },
+          { q: "What does a LEFT JOIN return that an INNER JOIN does not?", opts: ["Only matching rows", "All rows from the right table with nulls for no match", "All rows from the left table, matched rows from the right, with NULLs where there's no match", "Duplicate rows only"], a: 2, ex: "LEFT JOIN keeps every row from the left table regardless of a match on the right." },
+          { q: "Which window function assigns a unique sequential number to rows, even with ties?", opts: ["RANK()", "DENSE_RANK()", "ROW_NUMBER()", "NTILE()"], a: 2, ex: "ROW_NUMBER() never repeats a number, unlike RANK()/DENSE_RANK() which can tie." },
+          { q: "A CTE (WITH clause) is mainly used to:", opts: ["Permanently store a table", "Improve readability by naming a temporary result set for one query", "Create an index", "Delete duplicate rows"], a: 1, ex: "A CTE exists only for the duration of the query — it's for readability and reuse within that query." },
+          { q: "Which function fetches a value from the next row within the same result set?", opts: ["LAG()", "LEAD()", "OFFSET()", "NEXT()"], a: 1, ex: "LEAD() looks forward to the next row; LAG() looks backward to the previous row." },
+          { q: "What's the main difference between UNION and UNION ALL?", opts: ["UNION is faster", "UNION ALL removes duplicates", "UNION removes duplicate rows, UNION ALL keeps them", "No difference"], a: 2, ex: "UNION does an implicit DISTINCT; UNION ALL is faster because it skips that dedup step." },
+          { q: "Which is the correct order SQL logically processes a query?", opts: ["SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY", "FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY", "WHERE → SELECT → FROM → ORDER BY", "GROUP BY → FROM → WHERE → SELECT"], a: 1, ex: "Even though you type SELECT first, SQL logically runs FROM/WHERE/GROUP BY/HAVING before SELECT and ORDER BY." },
+          { q: "An index on a column mainly helps with:", opts: ["Reducing storage size", "Speeding up lookups/filtering on that column", "Preventing duplicate values always", "Making INSERTs faster"], a: 1, ex: "Indexes speed up reads (WHERE/JOIN/ORDER BY) at some cost to write speed." },
+          { q: "Which SQL clause would you use to get the top 3 highest salaries per department?", opts: ["LIMIT 3 with GROUP BY", "A window function like RANK() OVER (PARTITION BY dept ORDER BY salary DESC)", "HAVING salary > 3", "DISTINCT salary"], a: 1, ex: "PARTITION BY resets the ranking per department — the classic 'top-N per group' pattern, asked constantly in interviews." },
+          { q: "NULL in SQL means:", opts: ["Zero", "Empty string", "Unknown / absence of a value", "False"], a: 2, ex: "NULL isn't 0 or blank — it represents unknown/missing data, which is why NULL = NULL returns unknown, not true." },
+        ],
+        scenarios: [
+          { q: "You're given a `transactions` table and asked to find customers whose total spend in the last 30 days is more than 2x their average monthly spend over the past year. Walk through your approach.", a: "1) Compute each customer's total spend in the trailing 30 days using a filtered aggregate or window function. 2) Compute their average monthly spend over the trailing 12 months (total/12, or AVG over monthly buckets via a CTE). 3) Join the two aggregates on customer_id. 4) Filter WHERE last_30_day_spend > 2 * avg_monthly_spend. Mention edge cases: customers with less than 12 months of history, and how you'd handle them (exclude or flag)." },
+          { q: "A dashboard is showing duplicate rows after you joined two tables. What's likely wrong and how do you fix it?", a: "Most likely a one-to-many join is fanning out rows — e.g. joining an orders table to an order_items table without aggregating first. Fix: aggregate the 'many' side (e.g. SUM/COUNT per order_id) in a subquery/CTE before joining, or use DISTINCT carefully (only as a last resort, since it can hide the real issue)." },
+          { q: "Interviewer asks: 'Write a query to find the second-highest salary without using LIMIT/OFFSET.' What's your approach?", a: "Use a subquery: SELECT MAX(salary) FROM employees WHERE salary < (SELECT MAX(salary) FROM employees). Or use DENSE_RANK() OVER (ORDER BY salary DESC) and filter rank = 2 — the window function approach is more robust and extends naturally to 'Nth highest'." },
+          { q: "You need to find months where sales dropped compared to the previous month — a classic month-over-month analysis. How would you structure the query?", a: "Use LAG(sales) OVER (ORDER BY month) to pull the previous month's sales into the same row, then filter WHERE sales < LAG(sales) OVER (...). Wrap it in a CTE for readability, and consider PARTITION BY region/product if the analysis needs to be per-segment." },
+          { q: "A stakeholder says your report numbers don't match what Finance has. How do you debug this using SQL alone?", a: "Check for: (1) different date filters / fiscal calendars, (2) duplicate rows from a bad join inflating totals, (3) different definitions of a metric (e.g. gross vs net revenue), (4) NULL handling in aggregates. Write a reconciliation query that buckets totals by source and date to isolate exactly where the numbers diverge before touching the dashboard." },
+        ]
+      },
+      excel: {
+        label: "Excel", color: "#5ec98d", demand: "Required in 50% of JDs, often paired with VBA",
+        why: "Cognizant, Wipro, Lenovo, JPMorgan and EY all explicitly ask for Advanced Excel — pivot tables, VBA macros, XLOOKUP. It's still the fastest way analysts turn raw data into an answer in a live meeting.",
+        topics: ["Core formulas: VLOOKUP/XLOOKUP/INDEX-MATCH", "Pivot Tables & Pivot Charts", "Data cleaning: Text-to-Columns, TRIM, duplicates", "Conditional formatting & data validation", "Power Query in Excel", "Power Pivot & basic DAX in Excel", "VBA macros for repetitive tasks", "Dashboard-style Excel reports"],
+        resources: [
+          { t: "ExcelJet", u: "https://exceljet.net/", d: "Best-in-class formula reference with real examples.", type: "Reference" },
+          { t: "Excel Easy", u: "https://www.excel-easy.com/", d: "Free structured tutorial from basics to VBA.", type: "Course" },
+          { t: "Chandoo.org", u: "https://chandoo.org/wp/", d: "Dashboards, charting and advanced Excel tricks.", type: "Blog/Course" },
+          { t: "Leila Gharani (YouTube)", u: "https://www.youtube.com/@LeilaGharani", d: "Widely recommended channel for Power Query, Power Pivot & VBA.", type: "YouTube" },
+          { t: "Microsoft Excel Help Center", u: "https://support.microsoft.com/en-us/excel", d: "Official docs for every function and feature.", type: "Reference" },
+        ],
+        mcqs: [
+          { q: "XLOOKUP has an advantage over VLOOKUP because it can:", opts: ["Only look right", "Look both left and right of the lookup column", "Only work on one sheet", "Not handle errors"], a: 1, ex: "VLOOKUP can only search to the right of the lookup column; XLOOKUP searches in either direction." },
+          { q: "In a Pivot Table, which area would you drag a field into to get a COUNT or SUM?", opts: ["Rows", "Filters", "Values", "Slicers"], a: 2, ex: "The Values area is where fields get aggregated (Sum, Count, Average, etc.)." },
+          { q: "What does the IFERROR function do?", opts: ["Deletes the cell", "Returns a custom value/message when a formula errors, otherwise the normal result", "Highlights errors in red only", "Converts text to numbers"], a: 1, ex: "IFERROR(formula, value_if_error) is the standard way to gracefully catch #N/A, #DIV/0! etc." },
+          { q: "Power Query is best used for:", opts: ["Making charts", "Repeatable data cleaning/transformation steps that can refresh automatically", "Sending emails", "Password protecting files"], a: 1, ex: "Power Query records your cleaning steps so the whole transformation reruns automatically when source data updates." },
+          { q: "Which shortcut/feature quickly splits one column of 'First Last' names into two columns?", opts: ["Text to Columns", "Remove Duplicates", "Freeze Panes", "Data Validation"], a: 0, ex: "Text to Columns (Data tab) splits on a delimiter like a space or comma." },
+          { q: "A VBA macro is best suited for:", opts: ["One-time analysis", "Automating a repetitive multi-step task across files", "Designing the company logo", "Only for charts"], a: 1, ex: "VBA shines when you need to repeat the exact same sequence of steps regularly — e.g. monthly report formatting." },
+        ],
+        scenarios: [
+          { q: "You get a raw export with inconsistent date formats, extra whitespace, and duplicate customer IDs. Walk through your Excel cleanup process before analysis.", a: "1) TRIM/CLEAN to strip whitespace and hidden characters. 2) Use Text-to-Columns or DATEVALUE to standardize dates. 3) Conditional Formatting or COUNTIF to flag duplicate IDs, then Remove Duplicates or investigate why they exist (are they legitimately repeat transactions?). 4) Consider doing this in Power Query instead if the report needs to refresh monthly — it's repeatable and auditable, unlike manual cleanup." },
+          { q: "Your manager wants a report that updates automatically every week when a new CSV lands in a folder. How would you build this in Excel?", a: "Use Power Query to connect to the folder/file, define the transformation steps once, and set it to refresh (manually or via Power Automate/scheduled refresh if using Excel Online/SharePoint). Build the Pivot Tables/charts on top of the Power Query output so a single 'Refresh All' updates everything downstream." },
+        ]
+      },
+      powerbi: {
+        label: "Power BI", color: "#e8c14a", demand: "Required in 56% of JDs — the most-requested BI tool overall",
+        why: "Power BI shows up more than Tableau across your JD list — Accenture, HCL, Siemens, TCS and Hitachi Energy all ask for it specifically, often with DAX and data modeling called out separately as must-haves.",
+        topics: ["Power Query: connecting & shaping data", "Data modeling: star schema, relationships, cardinality", "DAX basics: SUM, CALCULATE, FILTER, ALL", "DAX time intelligence (YTD, MTD, SAMEPERIODLASTYEAR)", "Visualizations & report design best practices", "Row-level security & governance basics", "Publishing & scheduled refresh (Power BI Service)", "Performance optimization (star schema > flat tables)"],
+        resources: [
+          { t: "Microsoft Learn — Power BI", u: "https://learn.microsoft.com/en-us/training/powerplatform/power-bi", d: "Official, free, structured Power BI learning paths.", type: "Course" },
+          { t: "SQLBI", u: "https://www.sqlbi.com/", d: "The gold-standard resource for learning DAX properly.", type: "Reference" },
+          { t: "Guy in a Cube (YouTube)", u: "https://www.youtube.com/@GuyInACube", d: "Weekly practical Power BI tips from ex-Microsoft staff.", type: "YouTube" },
+          { t: "RADACAD", u: "https://radacad.com/blog", d: "Deep-dive articles on Power BI modeling and DAX patterns.", type: "Blog" },
+          { t: "Power BI Community Gallery", u: "https://community.fabric.microsoft.com/t5/Data-Stories-Gallery/bd-p/DataStories", d: "Real dashboards to study for design inspiration.", type: "Gallery" },
+        ],
+        mcqs: [
+          { q: "What's the recommended data model shape in Power BI for performance?", opts: ["Flat single table", "Star schema (fact table + dimension tables)", "Snowflake with 10+ joins", "No model needed"], a: 1, ex: "A star schema (one fact table linked to several dimension tables) is faster and easier to write DAX against than a giant flat table." },
+          { q: "CALCULATE() in DAX is mainly used to:", opts: ["Format numbers", "Change the filter context of a calculation", "Create a new table", "Import data"], a: 1, ex: "CALCULATE is the core DAX function that lets you override/add filters to modify the context an expression is evaluated in." },
+          { q: "Which is true about DAX measures vs calculated columns?", opts: ["Measures are computed row-by-row and stored", "Calculated columns are computed at query time and not stored", "Measures are computed at query/render time and not stored in the table; calculated columns are stored row-by-row", "There's no difference"], a: 2, ex: "Measures are dynamic and evaluated based on filter context; calculated columns are static values computed once and stored." },
+          { q: "Row-Level Security (RLS) in Power BI is used to:", opts: ["Speed up refresh", "Restrict which rows of data different users can see in the same report", "Format visuals", "Merge queries"], a: 1, ex: "RLS applies filters based on the logged-in user's role, so the same report shows different data to different viewers." },
+          { q: "What does a 'many-to-many' relationship warning usually mean you should check?", opts: ["Nothing, ignore it", "Whether your fact-to-dimension keys are actually unique on the dimension side", "That you need more visuals", "That refresh will fail"], a: 1, ex: "Power BI expects the 'one' side of a relationship to have unique keys; a many-to-many often signals a modeling issue to fix." },
+          { q: "Which DAX time-intelligence function gives you Year-To-Date totals?", opts: ["TOTALYTD()", "SAMEPERIODLASTYEAR()", "DATEADD()", "ALLEXCEPT()"], a: 0, ex: "TOTALYTD() accumulates a measure from the start of the year to the current date in context." },
+        ],
+        scenarios: [
+          { q: "A stakeholder says the dashboard is 'too slow' when they apply filters. How do you approach diagnosing and fixing it?", a: "Check the model first: is it a flat wide table instead of a star schema? Are there unnecessary bi-directional relationships? Check DAX measures for inefficient patterns (e.g. iterating row-by-row with FILTER over huge tables instead of using CALCULATE with simple filters). Reduce visual count per page, use aggregation tables for huge fact tables, and check whether Import mode vs DirectQuery is the right choice for the data size." },
+          { q: "You need to show 'Sales this month vs same month last year' on an executive dashboard. How do you build this measure?", a: "Create a base measure like Total Sales = SUM(Sales[Amount]). Then LY Sales = CALCULATE([Total Sales], SAMEPERIODLASTYEAR('Date'[Date])). Finally a variance measure = [Total Sales] - [LY Sales], and a % variance = DIVIDE([Total Sales]-[LY Sales], [LY Sales]). This requires a proper Date dimension table marked as the date table." },
+        ]
+      },
+      tableau: {
+        label: "Tableau", color: "#5aa9e6", demand: "Required in 38% of JDs, common in product/retail/travel companies",
+        why: "Goibibo, Cielo Talent, EaseMyTrip and Citi list Tableau as a required or preferred tool — often interchangeably with Power BI, so knowing both makes you a stronger candidate for a wider set of JDs.",
+        topics: ["Connecting to data & data source setup", "Dimensions vs Measures, discrete vs continuous", "Calculated fields & table calculations", "LOD (Level of Detail) expressions: FIXED/INCLUDE/EXCLUDE", "Dashboard design & actions (filters, highlights)", "Parameters & dynamic dashboards", "Publishing to Tableau Public/Server", "Storytelling with data (dashboard narrative flow)"],
+        resources: [
+          { t: "Tableau Free Training Videos", u: "https://www.tableau.com/learn/training", d: "Official free video library, beginner to advanced.", type: "Course" },
+          { t: "Tableau Public", u: "https://public.tableau.com/", d: "Free version of Tableau + a gallery of real dashboards to study.", type: "Tool/Gallery" },
+          { t: "Playfair Data (YouTube)", u: "https://www.youtube.com/@Playfairdata", d: "Practical Tableau tutorials by Ann K. Emery's collaborator Ben Jones' peers — strong on LOD & viz best practice.", type: "YouTube" },
+          { t: "Tableau LOD Expressions Guide", u: "https://help.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields_lod_overview.htm", d: "Official documentation on FIXED/INCLUDE/EXCLUDE.", type: "Reference" },
+          { t: "Makeover Monday", u: "https://www.makeovermonday.co.uk/", d: "Weekly real datasets to practice building and improving dashboards.", type: "Practice" },
+        ],
+        mcqs: [
+          { q: "In Tableau, blue pills represent:", opts: ["Continuous fields", "Discrete/categorical fields", "Calculated fields only", "Errors"], a: 1, ex: "Blue = discrete (categorical), Green = continuous (measures/dates) — this affects axis behavior and how visuals render." },
+          { q: "A FIXED LOD expression calculates a value:", opts: ["At the same granularity as the view always", "At a granularity you specify, independent of the visual's dimensions", "Only for the first row", "Never used in dashboards"], a: 1, ex: "{FIXED [Customer] : SUM([Sales])} computes total sales per customer regardless of what's on the view — great for 'customer lifetime value' style metrics." },
+          { q: "What's the difference between a Filter and a Parameter in Tableau?", opts: ["No difference", "A Filter restricts the data shown; a Parameter is a user-input value that can drive calculated fields, titles, or filter logic dynamically", "Parameters are always faster", "Filters can't be interactive"], a: 1, ex: "Parameters are flexible input values (a single value at a time) often combined with calculated fields to let users dynamically switch a metric or threshold." },
+          { q: "Dashboard Actions in Tableau (Filter/Highlight/URL) are mainly used for:", opts: ["Styling text", "Making dashboards interactive — clicking one chart affects others", "Connecting to a database", "Exporting to PDF"], a: 1, ex: "Actions are what let you click a bar in one chart and have another chart filter/highlight in response." },
+        ],
+        scenarios: [
+          { q: "You need a KPI showing 'average order value per customer' but the view is broken down by product category, which changes the average if you just drag Sales/Orders in. How do you fix it?", a: "Use a FIXED LOD expression: {FIXED [Customer ID] : SUM([Sales])} divided by {FIXED [Customer ID] : COUNTD([Order ID])}. This locks the calculation to the customer level regardless of what other dimensions (like category) are present in the view, so the number stays correct even when sliced further." },
+          { q: "A regional manager wants to click a specific region on a map and instantly filter every other chart on the dashboard to that region. How do you build this?", a: "Add a Dashboard Action (Filter action) triggered on 'Select', with the map as the source sheet and the other worksheets as targets, mapped on the Region field. Optionally add a 'clear' option so users can reset the filter easily." },
+        ]
+      },
+      python: {
+        label: "Python", color: "#e0654f", demand: "Required in 62% of JDs — the fastest-growing must-have skill",
+        why: "CGI, JPMorgan, Citi, Optum and Coupang all specifically ask for Python with Pandas/NumPy — often for automation, data cleaning at scale, and increasingly for basic ML/statistics work beyond what Excel can do.",
+        topics: ["Python fundamentals (variables, loops, functions)", "Pandas: read_csv/Excel, filtering, groupby, merge/join", "NumPy basics for numeric operations", "Data cleaning: handling nulls, duplicates, outliers", "Exploratory Data Analysis (EDA) with Matplotlib/Seaborn", "Basic automation scripts (file processing, report generation)", "Intro to scikit-learn (only if JD lists ML/predictive skills)", "Working in Jupyter/Google Colab + basic Git"],
+        resources: [
+          { t: "Kaggle Learn — Python & Pandas", u: "https://www.kaggle.com/learn", d: "Free, hands-on micro-courses with real notebooks and datasets.", type: "Course" },
+          { t: "freeCodeCamp — Data Analysis with Python", u: "https://www.freecodecamp.org/learn/data-analysis-with-python/", d: "Full free certification-style course.", type: "Course" },
+          { t: "W3Schools Python", u: "https://www.w3schools.com/python/", d: "Quick syntax reference and try-it-yourself editor.", type: "Reference" },
+          { t: "Real Python", u: "https://realpython.com/", d: "In-depth tutorials once you're past the basics.", type: "Blog/Course" },
+          { t: "Pandas Official Docs", u: "https://pandas.pydata.org/docs/", d: "Best reference once you know the basics and need specifics.", type: "Reference" },
+          { t: "Google Colab", u: "https://colab.research.google.com/", d: "Free hosted Jupyter notebooks — no install needed.", type: "Tool" },
+        ],
+        mcqs: [
+          { q: "Which Pandas function combines two DataFrames based on a common column, like a SQL JOIN?", opts: ["concat()", "merge()", "append()", "groupby()"], a: 1, ex: "pd.merge(df1, df2, on='key', how='left') behaves like a SQL join." },
+          { q: "df.groupby('region')['sales'].sum() does what?", opts: ["Sorts sales by region", "Sums sales for each unique region", "Deletes the region column", "Creates a chart"], a: 1, ex: "groupby splits the data by 'region' then applies sum() to 'sales' within each group — the pandas equivalent of SQL GROUP BY." },
+          { q: "Which method would you use to check for missing values in a DataFrame?", opts: ["df.isnull().sum()", "df.dropna(inplace=False)", "df.head()", "df.columns"], a: 0, ex: "df.isnull().sum() gives a count of missing values per column, the standard first EDA check." },
+          { q: "What does df.fillna(df['col'].mean()) do?", opts: ["Deletes rows with missing values", "Fills missing values in a column with that column's mean", "Removes the column entirely", "Sorts the DataFrame"], a: 1, ex: "A common imputation technique — replacing NaNs with the column's mean (or median for skewed data)." },
+          { q: "Which library is most commonly used for quick exploratory visualizations in Python?", opts: ["Matplotlib/Seaborn", "Django", "Flask", "Requests"], a: 0, ex: "Matplotlib is the base plotting library; Seaborn builds on it for statistical/prettier charts." },
+          { q: "In a Jupyter notebook, what's the benefit of splitting code into cells?", opts: ["No benefit", "You can run and re-run parts of your analysis independently without re-executing everything", "It makes code slower", "It's required by Python"], a: 1, ex: "Cell-based execution is core to exploratory analysis — test a transformation, see the output, adjust, without rerunning the whole script." },
+        ],
+        scenarios: [
+          { q: "You load a CSV with 200,000 rows and notice some numeric columns imported as text (object dtype), with commas as thousand separators. How do you fix this in Pandas?", a: "Use pd.read_csv with thousands=',' or clean the column post-load: df['col'] = df['col'].str.replace(',', '').astype(float). Verify with df.dtypes afterward, and check for other stray characters (currency symbols, whitespace) causing the same issue in more columns." },
+          { q: "Your manager wants a script that runs every Monday, pulls last week's data, and emails a summary report. How would you structure this in Python at a high level?", a: "Structure it as: (1) a data extraction step (read from DB/API/file), (2) a transformation step using Pandas to compute the weekly summary, (3) a report generation step (e.g. build an Excel file with openpyxl or a simple HTML/plot), (4) an email step (smtplib or an email API). Schedule it with a cron job / Task Scheduler / Airflow depending on the environment, and add try/except logging so failures are visible." },
+          { q: "You're asked to identify outliers in a sales dataset before building a forecasting model. What's your approach?", a: "Start with visual checks (boxplot, histogram) and statistical methods: IQR method (flag values beyond Q1-1.5*IQR or Q3+1.5*IQR) or Z-score (flag |z|>3 for roughly normal data). Decide with the business whether outliers are errors to remove or real extreme events (e.g. a genuine bulk order) to keep — don't blindly delete them." },
+        ]
+      },
+      stats: {
+        label: "Statistics & Business Sense", color: "#c98be0", demand: "Explicitly required in 26% of JDs, implicitly expected in nearly all",
+        why: "Paisabazaar, Innova Solutions, Accenture and EaseMyTrip explicitly test statistical thinking. Even where it's not a bullet point, every JD expects you to 'identify trends, patterns and insights' — that's applied statistics.",
+        topics: ["Descriptive statistics: mean, median, mode, std dev, variance", "Distributions: normal distribution, skewness", "Correlation vs Causation", "Hypothesis testing basics & p-values", "A/B testing fundamentals", "KPI & metric design (what makes a good metric)", "Confidence intervals (conceptual understanding)", "Basics of regression & clustering (only where JD lists ML)"],
+        resources: [
+          { t: "Khan Academy — Statistics & Probability", u: "https://www.khanacademy.org/math/statistics-probability", d: "Free, video-based, the best starting point for fundamentals.", type: "Course" },
+          { t: "StatQuest (YouTube)", u: "https://www.youtube.com/@statquest", d: "Josh Starmer's channel — makes statistics genuinely click.", type: "YouTube" },
+          { t: "Seeing Theory (Brown University)", u: "https://seeing-theory.brown.edu/", d: "Beautiful interactive visualizations of probability & statistics concepts.", type: "Interactive" },
+          { t: "StatTrek", u: "https://stattrek.com/", d: "Reference + practice problems for hypothesis testing and distributions.", type: "Reference" },
+        ],
+        mcqs: [
+          { q: "A p-value of 0.03 in a hypothesis test (using alpha=0.05) generally means:", opts: ["The null hypothesis is definitely false", "There's statistically significant evidence to reject the null hypothesis", "The result is not significant", "The sample size was too small"], a: 1, ex: "Since 0.03 < 0.05, the result falls in the 'statistically significant' zone — but this doesn't prove causation or practical significance." },
+          { q: "A strong correlation between two variables tells you:", opts: ["One variable causes the other", "The variables move together, but doesn't by itself prove causation", "Nothing useful", "Only that data is missing"], a: 1, ex: "Correlation ≠ causation is the single most tested statistics concept in analyst interviews — always mention confounding variables." },
+          { q: "In A/B testing, the 'control group' is:", opts: ["The group that gets the new feature/change", "The baseline group that doesn't get the change, used for comparison", "An invalid concept", "Always the larger group"], a: 1, ex: "The control experiences the current/existing experience; the treatment group gets the change being tested." },
+          { q: "Which measure of central tendency is most affected by extreme outliers?", opts: ["Median", "Mode", "Mean", "None, they're all equally affected"], a: 2, ex: "The mean is pulled toward extreme values; median is more robust to outliers — this is why 'median household income' is used instead of 'mean'." },
+          { q: "A good KPI should be:", opts: ["As complex as possible", "Actionable, measurable, and tied to a business objective", "Only understood by data teams", "Changed every week"], a: 1, ex: "KPIs that don't drive a decision or aren't clearly measurable tend to get ignored by stakeholders — a recurring theme across the JDs' 'translate data into insights' requirement." },
+        ],
+        scenarios: [
+          { q: "Marketing says a new ad campaign increased sales by 20%, but they didn't run an A/B test. How do you evaluate whether the campaign actually caused the increase?", a: "Look for confounding factors: seasonality (was it a festive month?), concurrent promotions, or organic growth trends. Compare against a similar prior period or a control region/segment that didn't see the campaign if such data exists. Without a proper experiment, be clear in your findings that this is correlational evidence, not proof of causation, and suggest a proper A/B test next time." },
+          { q: "You're asked to define a single 'health metric' for a subscription product's engagement. What's your thought process?", a: "Start from the business goal (retention/revenue), pick a metric that's measurable, sensitive to real changes, and hard to game (e.g. weekly active users doing a core action, not just logins). Validate it against a known good/bad period to see if it moves the way you'd expect, and pair it with 1-2 guardrail metrics so optimizing it doesn't harm something else (e.g. engagement up but churn also up)." },
+        ]
+      },
+    };
+
+    /* =========================================================
+       4. PROJECTS
+       ========================================================= */
+    const projects = [
+      {
+        name: "Retail Sales Performance Dashboard", stack: ["Excel", "Power BI", "DAX"],
+        demonstrates: "End-to-end BI workflow: modeling, DAX, and business storytelling — matches Cognizant, HCL, Accenture JDs directly.",
+        steps: "Get a retail sales dataset (Kaggle: 'Superstore Sales'). Build a star schema (Sales fact + Date/Product/Region dimensions). Create DAX measures for YoY growth, YTD sales, and top-product ranking. Design a 3-page dashboard: Executive Summary, Regional Deep-Dive, Product Performance.",
+        resume: "Built a Power BI dashboard on 10K+ retail transactions with DAX-driven YoY/YTD KPIs, reducing manual reporting time by an estimated 5+ hours/week."
+      },
+      {
+        name: "SQL Data Cleaning & Reporting Pipeline", stack: ["SQL", "Python"],
+        demonstrates: "Data quality and validation — the #1 recurring theme across Snapdeal, EXL and Indegene JDs.",
+        steps: "Take a messy public dataset (duplicates, nulls, inconsistent formats). Write SQL to profile data quality issues (row counts, null %, duplicate keys). Use Python/Pandas to clean and standardize. Load the clean version back and write validation queries proving the fix.",
+        resume: "Designed a SQL + Python data validation pipeline that identified and resolved 15%+ data quality issues in a 50K-row dataset before reporting."
+      },
+      {
+        name: "Customer Segmentation Analysis", stack: ["Python", "Clustering", "Statistics"],
+        demonstrates: "Applied statistics/ML — matches Paisabazaar, Innova Solutions and Coupang's segmentation-style JDs.",
+        steps: "Use an e-commerce/telecom customer dataset (Kaggle). Engineer RFM (Recency, Frequency, Monetary) features in Pandas. Apply K-Means clustering with scikit-learn, choose K using the elbow method. Profile each segment in plain business language (e.g. 'high-value at-risk', 'loyal low-spend').",
+        resume: "Segmented 5,000+ customers into actionable RFM-based clusters using Python, informing a targeted retention strategy."
+      },
+      {
+        name: "Digital Marketing Analytics Dashboard", stack: ["SQL", "GA4 concepts", "Tableau"],
+        demonstrates: "Web/digital analytics — matches Topgear Consultants' GA4/BigQuery/Tableau JD.",
+        steps: "Use a public GA4 sample dataset or a marketing campaign dataset from Kaggle. Model funnel stages (impressions → clicks → conversions). Calculate CTR, CPC, conversion rate by channel in SQL. Build a Tableau dashboard showing channel ROI and funnel drop-off.",
+        resume: "Built a marketing funnel dashboard in Tableau analyzing channel-wise conversion rates and ROI across 4+ acquisition channels."
+      },
+      {
+        name: "Financial KPI & Variance Reporting", stack: ["Excel VBA", "Power BI", "SQL"],
+        demonstrates: "Finance-domain reporting — matches Wipro, Siemens, JPMorgan's financial reporting JDs.",
+        steps: "Build a mock monthly budget-vs-actual dataset. Use SQL to calculate variance % by department/cost-center. Automate the monthly Excel-to-report step with a simple VBA macro. Visualize the variance and trend in Power BI with drill-through to department detail.",
+        resume: "Automated a monthly budget-vs-actual variance report (VBA + Power BI), cutting report preparation time from 3 hours to under 30 minutes."
+      },
+      {
+        name: "End-to-End ETL + BI Dashboard", stack: ["Python", "SQL", "Power BI", "GitHub"],
+        demonstrates: "The full pipeline — extraction, transformation, modeling, visualization — matches EXL, Virtusa, LTM's ETL-heavy JDs.",
+        steps: "Pull raw data from a public API or CSV source with Python. Load it into a local SQL database (SQLite/PostgreSQL). Transform with SQL views (bronze → silver → gold layering, like EXL's JD literally asks for). Connect Power BI to the database and build the final dashboard. Document the whole pipeline in a GitHub README with an architecture diagram.",
+        resume: "Built a Python + SQL ETL pipeline (bronze/silver/gold layers) feeding a live Power BI dashboard, documented end-to-end on GitHub."
+      },
+    ];
+
+    /* =========================================================
+       5. TOOLKIT
+       ========================================================= */
+    const toolkit = [
+      { name: "Microsoft Excel / Google Sheets", tag: "Spreadsheets", desc: "Non-negotiable baseline tool appearing in half of all JDs. Google Sheets is a free substitute if you don't have Excel." },
+      { name: "MySQL Workbench / PostgreSQL + pgAdmin", tag: "SQL", desc: "Free, industry-standard databases to practice real SQL against, not just browser sandboxes." },
+      { name: "DB Fiddle / SQLZoo", tag: "SQL Practice", desc: "Zero-install browser SQL sandboxes for quick daily practice." },
+      { name: "Power BI Desktop", tag: "BI Tool", desc: "100% free Windows app — the single most requested BI tool in your JD set." },
+      { name: "Tableau Public", tag: "BI Tool", desc: "Free version of Tableau; publishes publicly, perfect for a portfolio." },
+      { name: "Anaconda / Python + VS Code", tag: "Python", desc: "Full Python environment with Jupyter, Pandas, NumPy pre-installed." },
+      { name: "Google Colab", tag: "Python (no install)", desc: "Free hosted notebooks — ideal if your laptop is low on space/RAM." },
+      { name: "Kaggle", tag: "Datasets", desc: "Free real-world datasets for every project idea in this roadmap." },
+      { name: "Git & GitHub", tag: "Version Control", desc: "Every project you build should live in a public GitHub repo with a clear README — recruiters check this." },
+      { name: "Canva / Notion", tag: "Presentation", desc: "For turning a project into a clean case-study page or one-pager for your resume/portfolio." },
+    ];
+
+    /* =========================================================
+       6. INTERVIEW KIT
+       ========================================================= */
+    const interviewKit = {
+      hr: ["Tell me about yourself.", "Why do you want to work as a Data Analyst?", "Walk me through a project on your resume.", "Where do you see yourself in 3 years?", "Why should we hire you over another candidate?"],
+      behavioral: ["Tell me about a time you found an error in your own analysis — what did you do?", "Describe a time you had to explain a technical finding to a non-technical stakeholder.", "Tell me about a time your analysis was ignored or challenged — how did you respond?", "Describe a situation where you had conflicting priorities and how you managed them."],
+      rapidFire: ["What's the difference between WHERE and HAVING?", "What's the difference between a Power BI measure and a calculated column?", "How do you handle missing data in a dataset?", "What's the difference between correlation and causation?", "How would you explain a p-value to a non-technical manager?", "What's your process when a dashboard number looks wrong?"],
+    };
+  </script>
+
+  <script>
+    /* ===================== RENDER ENGINE ===================== */
+    const tabDefs = [
+      { id: "overview", label: "Overview & JD Analysis" },
+      { id: "roadmap", label: "90-Day Roadmap" },
+      { id: "sql", label: "SQL" },
+      { id: "excel", label: "Excel" },
+      { id: "powerbi", label: "Power BI" },
+      { id: "tableau", label: "Tableau" },
+      { id: "python", label: "Python" },
+      { id: "stats", label: "Statistics" },
+      { id: "projects", label: "Resume Projects" },
+      { id: "toolkit", label: "Toolkit" },
+      { id: "interview", label: "Interview Kit" },
+    ];
+
+    const tabbar = document.getElementById('tabbar');
+    const panelsRoot = document.getElementById('panels');
+
+    tabDefs.forEach(t => {
+      const b = document.createElement('button');
+      b.className = 'tab-btn'; b.textContent = t.label; b.dataset.tab = t.id;
+      b.onclick = () => showTab(t.id);
+      tabbar.appendChild(b);
+    });
+
+    function showTab(id) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
+      document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + id));
+      window.scrollTo({ top: document.querySelector('nav.tabs').offsetTop - 1, behavior: 'smooth' });
+    }
+
+    function el(tag, cls, html) { const e = document.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; }
+
+    /* ---- Hero stats ---- */
+    const heroStats = document.getElementById('heroStats');
+    [["100+", "Jobs Analyzed"], ["90%", "JDs requiring SQL"], ["6", "Core Modules"], ["6", "Resume-Ready Projects"], ["90 Days", "To Placement-Ready"]].forEach(([n, l]) => {
+      const c = el('div', 'stat-chip', `<b>${n}</b><span>${l}</span>`);
+      heroStats.appendChild(c);
+    });
+
+    /* ---- OVERVIEW PANEL ---- */
+    function buildOverview() {
+      const p = el('div', 'panel'); p.id = 'panel-overview';
+      p.appendChild(el('div', 'section-title', '<h2>What the market actually wants</h2>'));
+      p.appendChild(el('p', 'jd-note', "Every bar below is derived directly from the 100+ job descriptions you provided — from Cognizant's Tableau/SQL/VBA ask to JPMorgan's Python+SQL+Excel combo to Citi's automation-and-BI stack. This is why the roadmap is ordered the way it is: highest-demand skills come first."));
+      const chart = el('div', 'jd-chart');
+      jdSkills.forEach(s => {
+        const row = el('div', 'bar-row');
+        row.appendChild(el('div', 'bar-label', s.name));
+        const track = el('div', 'bar-track');
+        const fill = el('div', 'bar-fill'); fill.style.width = '0%';
+        track.appendChild(fill);
+        row.appendChild(track);
+        row.appendChild(el('div', 'bar-pct', s.pct + '%'));
+        chart.appendChild(row);
+        requestAnimationFrame(() => setTimeout(() => { fill.style.width = s.pct + '%'; }, 60));
+      });
+      p.appendChild(chart);
+
+      p.appendChild(el('div', 'section-title', '<h2>Companies in this analysis</h2>'));
+      const tags = el('div', 'company-tags');
+      companyList.forEach(c => tags.appendChild(el('span', null, c)));
+      p.appendChild(tags);
+
+      p.appendChild(el('div', 'section-title', '<h2>How to use this page</h2>'));
+      const howBox = el('div', 'month-card');
+      howBox.innerHTML = `<ul style="margin:0;padding-left:20px;color:var(--text-dim);font-size:.92rem;line-height:1.9;">
+    <li>Follow the <b style="color:#fff">90-Day Roadmap</b> tab week by week — don't skip around.</li>
+    <li>Inside each module tab, check off topics as you learn them — your progress bar (bottom of screen) saves automatically in this browser.</li>
+    <li>Drill the <b style="color:#fff">MCQs and scenario questions</b> in every module before moving to the next — these are the exact question styles asked in real interviews.</li>
+    <li>Build all 6 <b style="color:#fff">Resume Projects</b> — each maps to a specific cluster of JDs, so together they cover almost every company on this list.</li>
+    <li>In the final week, run through the <b style="color:#fff">Interview Kit</b> tab and start applying.</li>
+  </ul>`;
+      p.appendChild(howBox);
+      panelsRoot.appendChild(p);
+    }
+
+    /* ---- ROADMAP PANEL ---- */
+    function buildRoadmap() {
+      const p = el('div', 'panel'); p.id = 'panel-roadmap';
+      p.appendChild(el('div', 'section-title', '<h2>Your 90-Day Placement Roadmap</h2>'));
+      p.appendChild(el('p', 'jd-note', "Three months, ordered by JD demand: foundations first (Excel, SQL — required almost everywhere), then visualization and Python (the differentiators), then depth, projects and interview readiness."));
+      roadmap.forEach(m => {
+        const card = el('div', 'month-card');
+        const head = el('div', 'month-head', `<h3>${m.month}</h3><span class="month-goal">${m.goal}</span>`);
+        card.appendChild(head);
+        const grid = el('div', 'week-grid');
+        m.weeks.forEach(w => {
+          const box = el('div', 'week-box');
+          box.appendChild(el('h4', null, w.title));
+          const ul = el('ul');
+          w.items.forEach(i => ul.appendChild(el('li', null, i)));
+          box.appendChild(ul);
+          grid.appendChild(box);
+        });
+        card.appendChild(grid);
+        p.appendChild(card);
+      });
+      panelsRoot.appendChild(p);
+    }
+
+    /* ---- MODULE PANELS ---- */
+    function buildModule(key) {
+      const m = modules[key];
+      const p = el('div', 'panel'); p.id = 'panel-' + key;
+
+      const hero = el('div', 'module-hero'); hero.style.setProperty('--mcolor', m.color);
+      hero.innerHTML = `<span class="demand-tag">${m.demand}</span><h2>${m.label}</h2><p class="why">${m.why}</p>`;
+      const topicsGrid = el('div', 'topics-grid');
+      m.topics.forEach((t, i) => {
+        const item = el('label', 'topic-item');
+        const cb = document.createElement('input'); cb.type = 'checkbox'; cb.dataset.module = key; cb.dataset.idx = i;
+        item.appendChild(cb);
+        item.appendChild(document.createTextNode(t));
+        topicsGrid.appendChild(item);
+      });
+      hero.appendChild(topicsGrid);
+      const progWrap = el('div', 'progress-wrap');
+      progWrap.innerHTML = `<div class="progress-bar-bg"><div class="progress-bar-fill" id="prog-${key}"></div></div><div class="progress-label" id="proglabel-${key}">0 / ${m.topics.length} topics checked off</div>`;
+      hero.appendChild(progWrap);
+      p.appendChild(hero);
+
+      p.appendChild(el('div', 'section-title', `<h2>Resources & where to practice</h2><span class="count-badge">${m.resources.length} curated links</span>`));
+      const rg = el('div', 'resource-grid');
+      m.resources.forEach(r => {
+        const c = el('div', 'resource-card searchable');
+        c.innerHTML = `<span class="res-type">${r.type}</span><br><a href="${r.u}" target="_blank" rel="noopener">${r.t} ↗</a><p>${r.d}</p>`;
+        rg.appendChild(c);
+      });
+      p.appendChild(rg);
+
+      p.appendChild(el('div', 'section-title', `<h2>MCQ Practice</h2><span class="count-badge">${m.mcqs.length} questions</span>`));
+      m.mcqs.forEach((q, i) => {
+        const d = document.createElement('details'); d.className = 'qa-item searchable';
+        const s = document.createElement('summary'); s.innerHTML = `${q.q} <span class="qtag">MCQ ${i + 1}</span>`;
+        d.appendChild(s);
+        const body = el('div', 'qa-body');
+        const ol = el('ul', 'mcq-options');
+        q.opts.forEach((o, oi) => {
+          const li = el('li', oi === q.a ? 'correct' : null, o + (oi === q.a ? ' ✓' : ''));
+          ol.appendChild(li);
+        });
+        body.appendChild(ol);
+        body.appendChild(el('div', 'explain', `<b>Why:</b> ${q.ex}`));
+        d.appendChild(body);
+        p.querySelector('.resource-grid') && null;
+        p.appendChild(d);
+      });
+
+      p.appendChild(el('div', 'section-title', `<h2>Scenario-Based Questions</h2><span class="count-badge">${m.scenarios.length} questions</span>`));
+      m.scenarios.forEach((q, i) => {
+        const d = document.createElement('details'); d.className = 'qa-item searchable';
+        const s = document.createElement('summary'); s.innerHTML = `${q.q} <span class="qtag">Scenario ${i + 1}</span>`;
+        d.appendChild(s);
+        const body = el('div', 'qa-body', `<b style="color:var(--orange)">Sample approach:</b><br>${q.a}`);
+        d.appendChild(body);
+        p.appendChild(d);
+      });
+
+      panelsRoot.appendChild(p);
+    }
+
+    /* ---- PROJECTS PANEL ---- */
+    function buildProjects() {
+      const p = el('div', 'panel'); p.id = 'panel-projects';
+      p.appendChild(el('div', 'section-title', '<h2>6 Resume-Ready Projects</h2>'));
+      p.appendChild(el('p', 'jd-note', "Each project is built to demonstrate a specific cluster of skills the JDs asked for together — not random tool combos. Build all 6 and you'll have a portfolio that speaks directly to almost every JD in this analysis."));
+      projects.forEach(pr => {
+        const c = el('div', 'project-card searchable');
+        c.innerHTML = `<h3>${pr.name}</h3>
+      <div class="stack">${pr.stack.map(s => `<span>${s}</span>`).join('')}</div>
+      <p style="color:var(--text-dim);font-size:.88rem;">${pr.demonstrates}</p>
+      <p style="color:var(--text-dim);font-size:.86rem;"><b style="color:#fff;">How to build it:</b> ${pr.steps}</p>
+      <div class="resume-line">"${pr.resume}"</div>`;
+        p.appendChild(c);
+      });
+      panelsRoot.appendChild(p);
+    }
+
+    /* ---- TOOLKIT PANEL ---- */
+    function buildToolkit() {
+      const p = el('div', 'panel'); p.id = 'panel-toolkit';
+      p.appendChild(el('div', 'section-title', '<h2>The Complete Toolkit</h2>'));
+      p.appendChild(el('p', 'jd-note', "Every tool here is either free or has a free tier. You don't need to buy anything to become placement-ready."));
+      const grid = el('div', 'tool-grid');
+      toolkit.forEach(t => {
+        const c = el('div', 'tool-card searchable');
+        c.innerHTML = `<span class="tool-tag">${t.tag}</span><h4>${t.name}</h4><p>${t.desc}</p>`;
+        grid.appendChild(c);
+      });
+      p.appendChild(grid);
+      panelsRoot.appendChild(p);
+    }
+
+    /* ---- INTERVIEW KIT PANEL ---- */
+    function buildInterviewKit() {
+      const p = el('div', 'panel'); p.id = 'panel-interview';
+      p.appendChild(el('div', 'section-title', '<h2>Interview Kit</h2>'));
+      p.appendChild(el('p', 'jd-note', "Beyond the technical MCQs and scenarios in each module, every data analyst interview also tests HR/behavioral fit and rapid-fire recall. Prepare all three categories."));
+
+      p.appendChild(el('div', 'section-title', '<h3>HR Questions</h3>'));
+      const hrBox = el('div', 'month-card');
+      const hrUl = el('ul'); interviewKit.hr.forEach(q => hrUl.appendChild(el('li', 'searchable', q))); hrUl.style.color = 'var(--text-dim)'; hrUl.style.fontSize = '.9rem'; hrUl.style.lineHeight = '2';
+      hrBox.appendChild(hrUl); p.appendChild(hrBox);
+
+      p.appendChild(el('div', 'section-title', '<h3>Behavioral (use the STAR method)</h3>'));
+      const behBox = el('div', 'month-card');
+      const behUl = el('ul'); interviewKit.behavioral.forEach(q => behUl.appendChild(el('li', 'searchable', q))); behUl.style.color = 'var(--text-dim)'; behUl.style.fontSize = '.9rem'; behUl.style.lineHeight = '2';
+      behBox.appendChild(behUl); p.appendChild(behBox);
+
+      p.appendChild(el('div', 'section-title', '<h3>Rapid-Fire Technical Recall</h3>'));
+      const rfBox = el('div', 'month-card');
+      const rfUl = el('ul'); interviewKit.rapidFire.forEach(q => rfUl.appendChild(el('li', 'searchable', q))); rfUl.style.color = 'var(--text-dim)'; rfUl.style.fontSize = '.9rem'; rfUl.style.lineHeight = '2';
+      rfBox.appendChild(rfUl); p.appendChild(rfBox);
+
+      p.appendChild(el('div', 'section-title', '<h3>Mock Interview Practice</h3>'));
+      const mockGrid = el('div', 'resource-grid');
+      [
+        { t: "Pramp", u: "https://www.pramp.com/", d: "Free peer-to-peer mock interviews, including analytics rounds." },
+        { t: "Glassdoor Interview Questions", u: "https://www.glassdoor.co.in/Interview/index.htm", d: "Search any company name + 'Data Analyst interview questions'." },
+        { t: "Interview Query", u: "https://www.interviewquery.com/", d: "Data-role-specific interview questions and mock practice." },
+      ].forEach(r => {
+        const c = el('div', 'resource-card searchable');
+        c.innerHTML = `<a href="${r.u}" target="_blank" rel="noopener">${r.t} ↗</a><p>${r.d}</p>`;
+        mockGrid.appendChild(c);
+      });
+      p.appendChild(mockGrid);
+      panelsRoot.appendChild(p);
+    }
+
+    /* ---- BUILD EVERYTHING ---- */
+    buildOverview();
+    buildRoadmap();
+    ["sql", "excel", "powerbi", "tableau", "python", "stats"].forEach(buildModule);
+    buildProjects();
+    buildToolkit();
+    buildInterviewKit();
+    showTab('overview');
+
+    /* ===================== PROGRESS TRACKING ===================== */
+    const STORAGE_KEY = 'daRoadmapProgress_v1';
+    function loadProgress() { try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; } catch (e) { return {}; } }
+    function saveProgress(data) { localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); }
+    let progress = loadProgress();
+
+    function applyProgressToCheckboxes() {
+      document.querySelectorAll('input[type=checkbox][data-module]').forEach(cb => {
+        const key = cb.dataset.module + '-' + cb.dataset.idx;
+        cb.checked = !!progress[key];
+      });
+      updateAllModuleBars();
+      updateOverallBar();
+    }
+    function updateAllModuleBars() {
+      Object.keys(modules).forEach(key => {
+        const total = modules[key].topics.length;
+        let checked = 0;
+        for (let i = 0; i < total; i++) { if (progress[key + '-' + i]) checked++; }
+        const fill = document.getElementById('prog-' + key);
+        const label = document.getElementById('proglabel-' + key);
+        if (fill) { fill.style.width = (checked / total * 100) + '%'; }
+        if (label) { label.textContent = `${checked} / ${total} topics checked off`; }
+      });
+    }
+    function updateOverallBar() {
+      let total = 0, checked = 0;
+      Object.keys(modules).forEach(key => {
+        total += modules[key].topics.length;
+        for (let i = 0; i < modules[key].topics.length; i++) { if (progress[key + '-' + i]) checked++; }
+      });
+      const pct = total ? Math.round(checked / total * 100) : 0;
+      document.getElementById('overallBarFill').style.width = pct + '%';
+      document.getElementById('overallPct').textContent = pct + '%';
+    }
+    document.addEventListener('change', (e) => {
+      if (e.target.matches('input[type=checkbox][data-module]')) {
+        const key = e.target.dataset.module + '-' + e.target.dataset.idx;
+        progress[key] = e.target.checked;
+        saveProgress(progress);
+        updateAllModuleBars();
+        updateOverallBar();
+      }
+    });
+    document.getElementById('resetBtn').onclick = () => {
+      if (confirm('Reset all progress? This cannot be undone.')) {
+        progress = {}; saveProgress(progress); applyProgressToCheckboxes();
+      }
+    };
+    applyProgressToCheckboxes();
+
+    /* ===================== GLOBAL SEARCH ===================== */
+    const searchInput = document.getElementById('globalSearch');
+    let searchTimer;
+    searchInput.addEventListener('input', () => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(runSearch, 150);
+    });
+    function runSearch() {
+      const q = searchInput.value.trim().toLowerCase();
+      document.querySelectorAll('.searchable').forEach(node => {
+        if (!q) { node.style.display = ''; return; }
+        const match = node.textContent.toLowerCase().includes(q);
+        node.style.display = match ? '' : 'none';
+      });
+      // auto open matching details
+      if (q) {
+        document.querySelectorAll('details.searchable').forEach(d => {
+          if (d.style.display !== 'none') d.open = true;
+        });
+      }
+    }
+  </script>
+</body>
+
+</html>
